@@ -18,6 +18,23 @@ Get the files from the [latest release](https://github.com/iamArun24/Screen_Stud
 The Windows files are not code-signed, so SmartScreen may show a warning. The APK is a debug build.
 This repository holds only the downloads and this README; the build steps below need the source code.
 
+## Install
+
+**Windows**
+1. Run `Studio-Recorder-Setup-1.0.0.exe`, or open the portable file directly.
+2. If SmartScreen appears, choose **More info**, then **Run anyway**.
+
+**Android**
+1. Open `Studio-Camera-1.0.0.apk` on the phone and allow installing from this source when asked.
+2. Open **Studio Camera** and allow the camera and microphone.
+
+**Connect over USB**
+1. On the phone, turn on **USB debugging** in Developer options and plug in the cable.
+2. Accept **Allow USB debugging?** on the phone.
+3. In Studio Recorder, choose **Phone** under Camera. The live picture appears on the Record page.
+
+To check a download, compare `Get-FileHash <file>` in PowerShell with the SHA-256 shown on the release page.
+
 ## Studio Recorder (desktop) – quick start
 
 ```powershell
